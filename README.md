@@ -1,4 +1,4 @@
-> **RETIRED:** This repository is retired and preserved read-only as historical archive. The active site lives at [drakestapleton.com](https://www.drakestapleton.com/) ([GitHub](https://github.com/drakestapleton/drakestapleton.com) | [Interplane](https://interplane.io/drakestapleton)).
+> **RETIRED:** This repository is retired and preserved read-only as historical archive. The active site lives at [drakestapleton.com](https://www.drakestapleton.com/) ([GitHub](https://github.com/drakestapleton/drakestapleton.com)).
 
 # Drake Stapleton: Freedom Fighter, AI Architect & Operator
 
